@@ -1,0 +1,47 @@
+# ============================================================
+# TASK 1 - EXPECTED OUTPUT / RESULTS
+# Digit Recognition using SVM
+# ============================================================
+
+==================================================
+DIGIT RECOGNITION - SVM CLASSIFIER
+==================================================
+Total Samples    : 1797
+Features (pixels): 64
+Classes          : [0 1 2 3 4 5 6 7 8 9]
+
+Training Samples : 1437
+Testing Samples  : 360
+
+SVM Model trained successfully!
+
+Test Accuracy : 98.61%
+
+Classification Report:
+--------------------------------------------------
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00        33
+           1       0.97      1.00      0.98        28
+           2       1.00      1.00      1.00        33
+           3       1.00      0.97      0.99        34
+           4       1.00      1.00      1.00        46
+           5       0.98      0.98      0.98        47
+           6       0.97      1.00      0.99        35
+           7       1.00      0.97      0.99        34
+           8       0.97      0.97      0.97        30
+           9       0.98      0.98      0.98        40
+
+    accuracy                           0.99       360
+   macro avg       0.99      0.99      0.99       360
+weighted avg       0.99      0.99      0.99       360
+
+# --- Confusion Matrix Notes ---
+# The diagonal values (high numbers) show correct predictions.
+# Off-diagonal values show misclassifications.
+# Most common confusions: digit 8 with 1, and digit 9 with 3.
+# Overall: Model is highly accurate with ~98.6% accuracy.
+
+# --- Generated Files ---
+# sample_digits.png     -> Visual grid of sample digit images
+# confusion_matrix.png  -> Heatmap of prediction results

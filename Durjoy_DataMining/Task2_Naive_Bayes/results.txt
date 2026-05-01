@@ -1,0 +1,50 @@
+
+# ============================================================
+# TASK 2 - EXPECTED OUTPUT / RESULTS
+# Naive Bayes - SMS Spam Classification
+# ============================================================
+
+==================================================
+NAIVE BAYES - SMS SPAM CLASSIFICATION
+==================================================
+Total Messages : 5572
+Label Distribution:
+ham     4825
+spam     747
+Name: label, dtype: int64
+
+Vocabulary Size (TF-IDF features): 3000
+Training Samples : 4457
+Testing Samples  : 1115
+
+Naive Bayes Model trained successfully!
+
+Test Accuracy : 97.49%
+
+Classification Report:
+--------------------------------------------------
+              precision    recall  f1-score   support
+
+         Ham       0.98      0.99      0.99       965
+        Spam       0.96      0.89      0.92       150
+
+    accuracy                           0.97      1115
+   macro avg       0.97      0.94      0.95      1115
+weighted avg       0.98      0.97      0.97      1115
+
+Confusion Matrix:
+[[956   9]
+ [ 19 131]]
+
+# --- Interpretation of Confusion Matrix ---
+# True Negatives  (Ham classified as Ham)  : 956  ✅
+# False Positives (Ham classified as Spam) :   9  ⚠️  (good email blocked)
+# False Negatives (Spam classified as Ham) :  19  ⚠️  (spam slipped through)
+# True Positives  (Spam classified as Spam): 131  ✅
+#
+# The model correctly identifies 97.49% of messages.
+# Only 9 legitimate messages were incorrectly flagged as spam.
+
+# --- Generated Files ---
+# nb_confusion_matrix.png   -> Heatmap: Ham vs Spam predictions
+# label_distribution.png    -> Bar chart of class distribution
